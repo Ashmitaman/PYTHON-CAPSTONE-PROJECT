@@ -1,6 +1,6 @@
 # Python Capstone Project
 
-A comprehensive Python capstone project demonstrating core programming concepts, data handling, and application architecture. *(Update this line with a specific 1–2 sentence summary of what your project does—e.g., a machine learning model, web scraper, CLI tool, or web app.)*
+A comprehensive Python capstone project demonstrating core programming concepts, data handling, and application architecture.  
 
 ## Overview
 
